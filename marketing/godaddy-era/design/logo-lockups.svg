@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="380" viewBox="0 0 960 380" role="img" aria-labelledby="t">
+  <title id="t">Keylink logo lockups: horizontal, stacked and reversed</title>
+  <rect width="960" height="380" fill="#F7F8FA"/>
+  <g font-family="Helvetica, Arial, sans-serif">
+    <g transform="translate(48 40)">
+      <path d="M0 20 L52 20 L52 116 L0 116 Z" fill="#12294A"/>
+      <path d="M52 20 L104 20 L104 116 L52 116 Z" fill="#1A7B6E"/>
+      <path d="M0 116 L104 116 L104 140 L0 140 Z" fill="#F0A820"/>
+      <text x="124" y="86" font-size="26" font-weight="700" fill="#12294A">KEYLINK</text>
+      <text x="124" y="116" font-size="14" letter-spacing="5" fill="#4A5568">TRANSPORT</text>
+      <text x="0" y="176" font-size="11" fill="#64748B">A. Horizontal, primary. Site header, letterhead.</text>
+    </g>
+    <g transform="translate(404 40)">
+      <path d="M46 20 L98 20 L98 116 L46 116 Z" fill="#12294A"/>
+      <path d="M98 20 L150 20 L150 116 L98 116 Z" fill="#1A7B6E"/>
+      <path d="M46 116 L150 116 L150 140 L46 140 Z" fill="#F0A820"/>
+      <text x="46" y="170" font-size="22" font-weight="700" fill="#12294A">KEYLINK</text>
+      <text x="46" y="192" font-size="12" letter-spacing="4" fill="#4A5568">TRANSPORT</text>
+      <text x="46" y="222" font-size="11" fill="#64748B">B. Stacked, square formats.</text>
+    </g>
+    <g transform="translate(736 40)">
+      <rect x="0" y="0" width="176" height="250" fill="#12294A"/>
+      <path d="M40 48 L86 48 L86 128 L40 128 Z" fill="#FFFFFF"/>
+      <path d="M86 48 L132 48 L132 128 L86 128 Z" fill="#1A7B6E"/>
+      <path d="M40 128 L132 128 L132 150 L40 150 Z" fill="#F0A820"/>
+      <text x="16" y="278" font-size="11" fill="#64748B">C. Reversed. Van panel, trailer rear.</text>
+    </g>
+    <text x="48" y="330" font-size="12" fill="#4A5568">Clear space: 1x cap height of the wordmark on all sides. Minimum width 96 px digital, 18 mm print.</text>
+    <text x="48" y="352" font-size="11" fill="#64748B">Lockup C drops the strap line below 64 px. Do not place the mark on a photo without the navy plate.</text>
+  </g>
+</svg>
