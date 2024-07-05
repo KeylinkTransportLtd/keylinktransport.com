@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="210" viewBox="0 0 640 210" role="img" aria-labelledby="t">
+  <title id="t">Outlined wordmark and small reversed variant</title>
+  <rect width="640" height="210" fill="#FFFFFF"/>
+  <g transform="translate(24 26)">
+    <path d="M0 0 L52 0 L52 96 L0 96 Z" fill="#12294A"/>
+    <path d="M52 0 L104 0 L104 96 L52 96 Z" fill="#1A7B6E"/>
+    <path d="M0 96 L104 96 L104 120 L0 120 Z" fill="#F0A820"/>
+    <g fill="#12294A">
+      <path d="M126 22 h10 v22 l18-22 h12 l-19 23 20 25 h-12 l-19-24 v24 h-10 Z"/>
+      <path d="M176 22 h26 v8 h-16 v12 h14 v8 h-14 v12 h17 v8 h-27 Z"/>
+      <path d="M210 22 h10 l10 17 10-17 h10 l-15 24 v24 h-10 v-24 Z"/>
+      <path d="M246 22 h10 v40 h17 v8 h-27 Z"/>
+      <path d="M272 22 h10 v48 h-10 Z"/>
+      <path d="M292 22 h10 l16 30 v-30 h10 v48 h-10 l-16-30 v30 h-10 Z"/>
+      <path d="M332 22 h10 v18 l16-18 h12 l-17 19 18 29 h-12 l-17-27 v27 h-10 Z"/>
+    </g>
+    <text x="0" y="156" font-size="10" fill="#64748B">Outlined, primary size, 128 px wide</text>
+  </g>
+  <g transform="translate(440 60)">
+    <rect x="-8" y="-8" width="68" height="76" fill="#12294A" opacity="0.08"/>
+    <path d="M0 0 L26 0 L26 48 L0 48 Z" fill="#FFFFFF"/>
+    <path d="M26 0 L52 0 L52 48 L26 48 Z" fill="#1A7B6E"/>
+    <path d="M0 48 L52 48 L52 60 L0 60 Z" fill="#F0A820"/>
+    <text x="0" y="90" font-size="9" fill="#64748B">Reversed, 26 px wide, strap line dropped</text>
+  </g>
+  <text x="24" y="196" font-size="10" fill="#64748B">Fonts converted to outlines 5 July 2024. Kerning matched to Helvetica Neue Bold at 26 px.</text>
+</svg>
