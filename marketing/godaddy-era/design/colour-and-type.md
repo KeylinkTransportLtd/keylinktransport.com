@@ -1,6 +1,6 @@
 ---
 created: "2024-07-04"
-updated: "2024-07-04"
+updated: "2024-07-07"
 record_type: "Design tokens"
 stage: "draft"
 ---
@@ -32,3 +32,7 @@ Helvetica Neue for headings, 700. System UI stack for body: -apple-system, Segoe
 | Caption | 13 px | 13 px | 1.4 |
 
 Body measure is capped at 68 characters.
+
+## Changes
+
+- 2024-07-07 Fixed the ordering so the opener comes before the sign-off.
