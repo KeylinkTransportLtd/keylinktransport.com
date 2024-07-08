@@ -1,6 +1,6 @@
 ---
 created: "2024-07-03"
-updated: "2024-07-03"
+updated: "2024-07-07"
 record_type: "Message house"
 stage: "draft"
 ---
@@ -30,3 +30,7 @@ Keylink Transport moves full truckload dry van freight from Abbotsford, BC. Stra
 1. Straight answers. Loaded on time.
 2. The Fraser Valley, covered.
 3. Booked, tracked, delivered.
+
+## Changes
+
+- 2024-07-07 Added the section on the crossing names.
