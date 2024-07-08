@@ -1,6 +1,6 @@
 ---
 created: "2024-07-03"
-updated: "2024-07-03"
+updated: "2024-07-07"
 record_type: "Brand identity"
 stage: "draft"
 owner: "Marketing"
@@ -50,3 +50,11 @@ Proof points still being confirmed: fleet count, years in operation, on-time per
 | Seamless logistics solutions tailored to your needs | Dry van capacity out of Abbotsford, booked by a person who answers the phone |
 | Industry-leading on-time performance | We will tell you when we cannot cover the lane |
 | Leverage our network | We run BC to Alberta and BC to Washington weekly |
+
+## Changes
+
+- 2024-07-21 Added the section on the weight example.
+
+## Changes
+
+- 2024-07-07 Corrected the date in the second paragraph.
