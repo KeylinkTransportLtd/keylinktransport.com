@@ -1,6 +1,6 @@
 ---
 created: "2024-07-05"
-updated: "2024-07-05"
+updated: "2024-07-09"
 record_type: "Review rubric"
 approver: "Sanjeev Sharma"
 ---
@@ -20,3 +20,7 @@ Every artefact is scored 1 to 4 on each line before it can be released. A 2 or b
 ## Release gate
 
 No file leaves the repository for print or for the site without a completed row in its review sheet showing a 3 or better and the approver's initials.
+
+## Changes
+
+- 2024-07-09 Fixed the ordering so the weight example comes before the sign-off.
