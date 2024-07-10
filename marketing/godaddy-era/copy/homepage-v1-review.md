@@ -1,6 +1,6 @@
 ---
 created: "2024-07-04"
-updated: "2024-07-04"
+updated: "2024-07-09"
 record_type: "Copy review"
 stage: "comments"
 ---
@@ -20,3 +20,12 @@ Reviewed with dispatch, 4 July 2024.
 ## Resolution note
 
 All five accepted. Draft 2 carries them. The phrase the same day stays only for loads booking more than 24 hours out, because a same-day cross-border request cannot always be quoted before the border closes.
+
+## Changes
+
+- 2024-07-11 Corrected a figure. the opener
+- 2024-08-17 Added the section on the contact block.
+
+## Changes
+
+- 2024-07-09 Corrected the date in the second paragraph.
