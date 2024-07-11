@@ -1,6 +1,6 @@
 ---
 created: "2024-07-04"
-updated: "2024-07-07"
+updated: "2024-07-10"
 record_type: "Design tokens"
 stage: "draft"
 ---
@@ -36,3 +36,4 @@ Body measure is capped at 68 characters.
 ## Changes
 
 - 2024-07-07 Fixed the ordering so the opener comes before the sign-off.
+- 2024-07-10 Added the section on the weight example.
