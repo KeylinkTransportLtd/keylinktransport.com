@@ -1,6 +1,6 @@
 ---
 created: "2024-07-09"
-updated: "2024-07-09"
+updated: "2024-07-12"
 record_type: "Web copy"
 stage: "draft"
 url: "keylinktransport.com/careers"
@@ -35,3 +35,7 @@ We are hiring Class 1 drivers for regional dry van work. Home most nights. No fo
 ## Apply
 
 Call dispatch at 778-666-3626 and ask for the hiring line, or send a résumé to the office.
+
+## Changes
+
+- 2024-07-12 Added the dock notes after the Friday call.
