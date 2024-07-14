@@ -1,6 +1,6 @@
 ---
 created: "2024-07-09"
-updated: "2024-07-09"
+updated: "2024-07-13"
 record_type: "Web copy"
 stage: "draft"
 url: "keylinktransport.com/contact"
@@ -32,3 +32,11 @@ Dispatch details go to the office inbox. Quote requests are answered in order of
 ## Hours
 
 Dispatch 05:30 to 18:00. Office 07:00 to 17:00. Monday to Friday.
+
+## Changes
+
+- 2024-07-13 Read again after the dispatch comments and cut the free-time rule.
+
+## Changes
+
+- 2024-07-13 Added a line on the date in the second paragraph.
