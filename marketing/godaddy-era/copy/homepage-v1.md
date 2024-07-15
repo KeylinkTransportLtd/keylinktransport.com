@@ -1,6 +1,6 @@
 ---
 created: "2024-07-04"
-updated: "2024-07-04"
+updated: "2024-07-14"
 record_type: "Web copy"
 stage: "draft"
 url: "keylinktransport.com/"
@@ -38,3 +38,8 @@ Abbotsford, Chilliwack, Langley, Surrey, Delta, Vancouver, the Lower Mainland, t
 ## Footer
 
 Keylink Transport, 2629 Progressive Way Unit A, Abbotsford BC. Dispatch 778-666-3626. Operating hours 05:30 to 18:00, Monday to Friday.
+
+## Changes
+
+- 2024-07-15 Second read. Tightened the access window and removed the repetition.
+- 2024-07-14 Fixed the ordering so the print stock line comes before the sign-off.
