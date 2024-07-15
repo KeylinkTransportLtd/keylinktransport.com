@@ -1,6 +1,6 @@
 ---
 created: "2024-07-05"
-updated: "2024-07-12"
+updated: "2024-07-14"
 record_type: "Type proof"
 stage: "tested"
 ---
@@ -22,7 +22,3 @@ The outlined mark renders identically in all five. Use it wherever the wordmark 
 ## Changes
 
 - 2024-07-14 Added the section on the dock notes.
-
-## Changes
-
-- 2024-07-12 Cut the heading after the second read.
