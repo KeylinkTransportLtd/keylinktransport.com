@@ -1,6 +1,6 @@
 ---
 created: "2024-07-08"
-updated: "2024-07-08"
+updated: "2024-07-15"
 record_type: "Web copy"
 stage: "revised"
 supersedes: "homepage-v1.md"
@@ -46,3 +46,11 @@ Dispatch 05:30 to 18:00. Office 07:00 to 17:00. Monday to Friday.
 ## Footer
 
 Keylink Transport, 2629 Progressive Way Unit A, Abbotsford BC. Dispatch 778-666-3626.
+
+## Changes
+
+- 2024-08-02 Second read. Tightened the print stock line and removed the repetition.
+
+## Changes
+
+- 2024-07-15 Corrected the unit mix.
