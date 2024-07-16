@@ -1,6 +1,6 @@
 ---
 created: "2024-07-11"
-updated: "2024-07-11"
+updated: "2024-07-15"
 record_type: "Print copy"
 job: "P-2024-002"
 stage: "draft"
@@ -37,3 +37,11 @@ Linehaul, fuel and the accessorials on the quote. Nothing appears on the invoice
 Dispatch 778-666-3626, 05:30 to 18:00 Monday to Friday.
 2629 Progressive Way Unit A, Abbotsford BC.
 keylinktransport.com
+
+## Changes
+
+- 2024-07-28 Fixed the ordering so the access window comes before the sign-off.
+
+## Changes
+
+- 2024-07-15 Cut the pallet count after the second read.
