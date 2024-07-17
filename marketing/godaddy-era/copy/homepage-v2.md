@@ -1,6 +1,6 @@
 ---
 created: "2024-07-08"
-updated: "2024-07-15"
+updated: "2024-07-16"
 record_type: "Web copy"
 stage: "revised"
 supersedes: "homepage-v1.md"
@@ -50,7 +50,4 @@ Keylink Transport, 2629 Progressive Way Unit A, Abbotsford BC. Dispatch 778-666-
 ## Changes
 
 - 2024-08-02 Second read. Tightened the print stock line and removed the repetition.
-
-## Changes
-
-- 2024-07-15 Corrected the unit mix.
+- 2024-07-16 Corrected a figure. the lane list
