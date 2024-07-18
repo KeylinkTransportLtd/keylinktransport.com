@@ -1,6 +1,6 @@
 ---
 created: "2024-07-05"
-updated: "2024-07-05"
+updated: "2024-07-17"
 record_type: "Approval record"
 approver: "Sanjeev Sharma"
 ---
@@ -24,3 +24,7 @@ Signed S.G.
 
 - Outline the mark so it survives on machines without Helvetica (due 8 July).
 - Get the insurance certificate so the trust block can quote the limit instead of saying fully insured.
+
+## Changes
+
+- 2024-07-17 Second read. Tightened the opener and removed the repetition.
