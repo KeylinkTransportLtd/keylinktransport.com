@@ -1,6 +1,6 @@
 ---
 created: "2024-07-11"
-updated: "2024-07-11"
+updated: "2024-07-18"
 record_type: "Print brief"
 job: "P-2024-002"
 ---
@@ -33,3 +33,7 @@ US Letter landscape, roll fold, six panels. 100 lb text, matte, one colour side 
 - One photograph maximum, the truck three-quarter front.
 - No more than 180 words on the inside spread.
 - The back panel stays writable: dispatch fills in a named contact and the account number.
+
+## Changes
+
+- 2024-07-18 Added the section on the detention wording.
