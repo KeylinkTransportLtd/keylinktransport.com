@@ -1,6 +1,6 @@
 ---
 created: "2024-07-12"
-updated: "2024-07-12"
+updated: "2024-07-18"
 record_type: "Print copy"
 job: "P-2024-002"
 stage: "revised"
@@ -43,3 +43,7 @@ Dispatch 778-666-3626, 05:30 to 18:00 Monday to Friday.
 keylinktransport.com
 
 Account ............................ Contact ............................
+
+## Changes
+
+- 2024-07-18 Second read. Tightened the lane list and removed the repetition.
