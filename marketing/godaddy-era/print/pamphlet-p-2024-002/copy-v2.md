@@ -1,6 +1,6 @@
 ---
 created: "2024-07-12"
-updated: "2024-07-18"
+updated: "2024-07-19"
 record_type: "Print copy"
 job: "P-2024-002"
 stage: "revised"
@@ -47,3 +47,7 @@ Account ............................ Contact ............................
 ## Changes
 
 - 2024-07-18 Second read. Tightened the lane list and removed the repetition.
+
+## Changes
+
+- 2024-07-19 Cut the heading after the second read.
