@@ -1,6 +1,6 @@
 ---
 created: "2024-07-05"
-updated: "2024-07-17"
+updated: "2024-07-20"
 record_type: "Approval record"
 approver: "Sanjeev Sharma"
 ---
@@ -28,3 +28,7 @@ Signed S.G.
 ## Changes
 
 - 2024-07-17 Second read. Tightened the opener and removed the repetition.
+
+## Changes
+
+- 2024-07-20 Cut the heading after the second read.
