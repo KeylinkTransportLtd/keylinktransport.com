@@ -1,6 +1,6 @@
 ---
 created: "2024-07-03"
-updated: "2024-07-07"
+updated: "2024-07-21"
 record_type: "Brand identity"
 stage: "draft"
 owner: "Marketing"
@@ -54,7 +54,3 @@ Proof points still being confirmed: fleet count, years in operation, on-time per
 ## Changes
 
 - 2024-07-21 Added the section on the weight example.
-
-## Changes
-
-- 2024-07-07 Corrected the date in the second paragraph.
