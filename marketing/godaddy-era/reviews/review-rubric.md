@@ -1,6 +1,6 @@
 ---
 created: "2024-07-05"
-updated: "2024-07-11"
+updated: "2024-07-21"
 record_type: "Review rubric"
 approver: "Sanjeev Sharma"
 ---
@@ -25,7 +25,3 @@ No file leaves the repository for print or for the site without a completed row 
 
 - 2024-07-09 Fixed the ordering so the weight example comes before the sign-off.
 - 2024-07-21 Second read. Tightened the rate lines and removed the repetition.
-
-## Changes
-
-- 2024-07-11 Added a line on the rate example.
