@@ -1,6 +1,6 @@
 ---
 created: "2024-07-09"
-updated: "2024-07-09"
+updated: "2024-07-21"
 record_type: "Web copy"
 stage: "draft"
 url: "keylinktransport.com/services"
@@ -37,3 +37,7 @@ url: "keylinktransport.com/services"
 ## Rates
 
 Lane, weight, accessorials and fuel. No separate surprise line for the appointment.
+
+## Changes
+
+- 2024-07-21 Added the section on the free-time rule.
