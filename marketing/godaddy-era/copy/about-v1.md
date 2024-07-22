@@ -1,6 +1,6 @@
 ---
 created: "2024-07-09"
-updated: "2024-07-09"
+updated: "2024-07-21"
 record_type: "Web copy"
 stage: "draft"
 url: "keylinktransport.com/about"
@@ -36,3 +36,7 @@ Abbotsford, Chilliwack, Mission, Langley, Surrey, Delta, Richmond, Vancouver, th
 
 2629 Progressive Way Unit A, Abbotsford BC.
 Dispatch 778-666-3626.
+
+## Changes
+
+- 2024-07-21 Read again after the dispatch comments and cut the dock notes.
