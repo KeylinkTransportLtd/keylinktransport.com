@@ -1,6 +1,6 @@
 ---
 created: "2024-07-03"
-updated: "2024-07-09"
+updated: "2024-07-22"
 record_type: "Folder note"
 ---
 
@@ -13,7 +13,3 @@ Reviewed by Sanjeev Sharma before use. Rule changes are new files with a new dat
 ## Changes
 
 - 2024-07-22 Corrected a figure. the contact block
-
-## Changes
-
-- 2024-07-09 Corrected the date in the second paragraph.
