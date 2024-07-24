@@ -1,6 +1,6 @@
 ---
 created: "2024-07-09"
-updated: "2024-07-09"
+updated: "2024-07-23"
 record_type: "Brand guidelines"
 stage: "draft"
 ---
@@ -31,3 +31,7 @@ Write the way dispatch talks. Short sentences, named lanes, no adjectives that c
 ## 6. Applications
 
 Letterhead, van decal, trailer rear, site header, LinkedIn banner, quote sheet, booking sheet. TBD: sizes for each.
+
+## Changes
+
+- 2024-07-23 Added the contact block after the Friday call.
