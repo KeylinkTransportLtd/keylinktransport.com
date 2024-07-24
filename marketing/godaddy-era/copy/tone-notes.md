@@ -1,6 +1,6 @@
 ---
 created: "2024-07-10"
-updated: "2024-07-20"
+updated: "2024-07-23"
 record_type: "Writing notes"
 ---
 # Tone notes from the copy review
@@ -17,8 +17,3 @@ Kept after the 4 July review because the same mistakes keep appearing.
 ## Changes
 
 - 2024-07-23 Added the section on the opener.
-- 2024-08-13 Corrected a figure. the detention wording
-
-## Changes
-
-- 2024-07-20 Added a line on the unit mix.
