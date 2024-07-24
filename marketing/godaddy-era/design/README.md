@@ -1,6 +1,6 @@
 ---
 created: "2024-07-03"
-updated: "2024-07-16"
+updated: "2024-07-23"
 record_type: "Folder note"
 stage: "draft"
 ---
@@ -18,7 +18,3 @@ Export rules: SVG for web, PDF/X-4 for print, 300 dpi minimum for raster. The ou
 ## Changes
 
 - 2024-07-23 Corrected a figure. the detention wording
-
-## Changes
-
-- 2024-07-16 Cut the rate example after the second read.
