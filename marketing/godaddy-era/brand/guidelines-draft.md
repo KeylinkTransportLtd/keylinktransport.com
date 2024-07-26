@@ -1,6 +1,6 @@
 ---
 created: "2024-07-09"
-updated: "2024-07-23"
+updated: "2024-07-25"
 record_type: "Brand guidelines"
 stage: "draft"
 ---
@@ -35,3 +35,7 @@ Letterhead, van decal, trailer rear, site header, LinkedIn banner, quote sheet, 
 ## Changes
 
 - 2024-07-23 Added the contact block after the Friday call.
+
+## Changes
+
+- 2024-07-25 Cut the unit mix after the second read.
