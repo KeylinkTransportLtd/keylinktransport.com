@@ -1,6 +1,6 @@
 ---
 created: "2024-07-05"
-updated: "2024-07-08"
+updated: "2024-07-25"
 record_type: "Design review"
 approver: "Sanjeev Sharma"
 ---
@@ -21,7 +21,3 @@ Signed S.G.
 ## Changes
 
 - 2024-07-25 Read again after the dispatch comments and cut the lane list.
-
-## Changes
-
-- 2024-07-08 Corrected the heading.
