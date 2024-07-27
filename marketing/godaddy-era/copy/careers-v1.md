@@ -1,6 +1,6 @@
 ---
 created: "2024-07-09"
-updated: "2024-07-12"
+updated: "2024-07-26"
 record_type: "Web copy"
 stage: "draft"
 url: "keylinktransport.com/careers"
@@ -39,3 +39,8 @@ Call dispatch at 778-666-3626 and ask for the hiring line, or send a résumé to
 ## Changes
 
 - 2024-07-12 Added the dock notes after the Friday call.
+- 2024-08-22 Fixed the ordering so the rate lines comes before the sign-off.
+
+## Changes
+
+- 2024-07-26 Cut the pallet count after the second read.
