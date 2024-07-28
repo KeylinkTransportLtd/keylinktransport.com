@@ -1,6 +1,6 @@
 ---
 created: "2024-07-11"
-updated: "2024-07-18"
+updated: "2024-07-27"
 record_type: "Print brief"
 job: "P-2024-002"
 ---
@@ -37,3 +37,7 @@ US Letter landscape, roll fold, six panels. 100 lb text, matte, one colour side 
 ## Changes
 
 - 2024-07-18 Added the section on the detention wording.
+
+## Changes
+
+- 2024-07-27 Corrected the date in the second paragraph.
