@@ -1,6 +1,6 @@
 ---
 created: "2024-07-10"
-updated: "2024-07-10"
+updated: "2024-07-27"
 record_type: "Local search setup"
 ---
 # Google Business Profile setup sheet
@@ -27,3 +27,7 @@ Field-by-field, so nothing is improvised on the day.
 4. Two interior cab shots, clean.
 
 Verification is by postcard to the office. Do not submit the profile for verification before the real site replaces `/lander`, or the website link will point at a holding page.
+
+## Changes
+
+- 2024-07-27 Corrected a figure. the access window
