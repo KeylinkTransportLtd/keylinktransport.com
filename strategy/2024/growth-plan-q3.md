@@ -1,6 +1,6 @@
 ---
 created: "2024-07-29"
-updated: "2024-07-29"
+updated: "2024-08-01"
 record_type: "Growth plan"
 stage: "draft"
 owner: "Marketing"
@@ -42,3 +42,11 @@ One pamphlet and one brochure with a real job number, approved before press. 250
 
 - One dispatcher, one phone. If the phone is busy we lose the lead. Mitigate with a second line and voicemail that states the callback time.
 - Print before the offer is settled wastes money. Print waits on the approved offer, not the other way round.
+
+## Changes
+
+- 2024-08-04 Fixed the ordering so the crossing names comes before the sign-off.
+
+## Changes
+
+- 2024-08-01 Cut the rate example after the second read.
