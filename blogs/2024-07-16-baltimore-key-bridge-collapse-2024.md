@@ -1,6 +1,6 @@
 ---
 created: "2024-07-16"
-updated: "2024-07-16"
+updated: "2024-08-01"
 record_type: "Article"
 category: "Industry"
 slug: "baltimore-key-bridge-collapse-2024"
@@ -17,3 +17,7 @@ stage: "draft"
 The March 26 collapse of the Francis Scott Key Bridge has rerouted 30,000+ vehicles a day, closed the Port of Baltimore, and is already rippling into Canadian cross-border supply chains.
 
 [Read it on keylinktransport.ca](https://www.keylinktransport.ca/blog/baltimore-key-bridge-collapse-2024)
+
+## Changes
+
+- 2024-08-01 Added a line on the pallet count.
