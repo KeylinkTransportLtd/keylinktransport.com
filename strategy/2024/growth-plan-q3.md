@@ -1,6 +1,6 @@
 ---
 created: "2024-07-29"
-updated: "2024-08-01"
+updated: "2024-08-04"
 record_type: "Growth plan"
 stage: "draft"
 owner: "Marketing"
@@ -46,7 +46,3 @@ One pamphlet and one brochure with a real job number, approved before press. 250
 ## Changes
 
 - 2024-08-04 Fixed the ordering so the crossing names comes before the sign-off.
-
-## Changes
-
-- 2024-08-01 Cut the rate example after the second read.
