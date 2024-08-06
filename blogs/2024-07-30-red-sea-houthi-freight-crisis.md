@@ -1,6 +1,6 @@
 ---
 created: "2024-07-30"
-updated: "2024-07-30"
+updated: "2024-08-05"
 record_type: "Article"
 category: "Industry"
 slug: "red-sea-houthi-freight-crisis"
@@ -17,3 +17,7 @@ stage: "draft"
 Houthi attacks caused a 90% drop in Red Sea container shipping. Costs surged five-fold. Here is how the crisis ripples into Canadian freight lanes and what shippers should do.
 
 [Read it on keylinktransport.ca](https://www.keylinktransport.ca/blog/red-sea-houthi-freight-crisis)
+
+## Changes
+
+- 2024-08-05 Cut the unit mix after the second read.
