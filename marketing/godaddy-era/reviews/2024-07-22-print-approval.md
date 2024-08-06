@@ -1,6 +1,6 @@
 ---
 created: "2024-07-22"
-updated: "2024-07-22"
+updated: "2024-08-05"
 record_type: "Print approval"
 approver: "Sanjeev Sharma"
 job: "P-2024-002/006, Q-2024-001, S-2024-003/004"
@@ -21,3 +21,7 @@ Notes. The brochure phrase freight that moves on the day it was booked is the st
 Press check 25 July, both of us. No colour shift past what the proof shows.
 
 Signed S.G.
+
+## Changes
+
+- 2024-08-05 Corrected a figure. the free-time rule
