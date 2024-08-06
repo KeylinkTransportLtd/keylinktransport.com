@@ -1,6 +1,6 @@
 ---
 created: "2024-07-24"
-updated: "2024-07-24"
+updated: "2024-08-05"
 record_type: "Article"
 category: "Industry"
 slug: "crowdstrike-outage-trucking-2024"
@@ -17,3 +17,7 @@ stage: "draft"
 On July 19, 2024, a faulty CrowdStrike update crashed 8.5 million Windows machines worldwide. Trucking companies lost TMS access, dispatch systems, and border clearance tools. Here is what happened and the lessons that stick.
 
 [Read it on keylinktransport.ca](https://www.keylinktransport.ca/blog/crowdstrike-outage-trucking-2024)
+
+## Changes
+
+- 2024-08-05 Added a line on the rate example.
