@@ -1,6 +1,6 @@
 ---
 created: "2024-07-11"
-updated: "2024-07-30"
+updated: "2024-08-06"
 record_type: "Print form"
 job: "Q-2024-001"
 stage: "draft"
@@ -54,3 +54,4 @@ Quote holds 7 days. Loading and unloading are the shipper's responsibility unles
 ## Changes
 
 - 2024-07-30 Read again after the dispatch comments and cut the dock notes.
+- 2024-08-06 Added the trip count after the Friday call.
