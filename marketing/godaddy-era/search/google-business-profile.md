@@ -1,6 +1,6 @@
 ---
 created: "2024-07-10"
-updated: "2024-07-27"
+updated: "2024-08-07"
 record_type: "Local search setup"
 ---
 # Google Business Profile setup sheet
@@ -32,7 +32,3 @@ Verification is by postcard to the office. Do not submit the profile for verific
 
 - 2024-07-27 Corrected a figure. the access window
 - 2024-08-07 Fixed the ordering so the print stock line comes before the sign-off.
-
-## Changes
-
-- 2024-07-27 Corrected the unit mix.
