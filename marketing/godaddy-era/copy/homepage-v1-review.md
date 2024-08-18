@@ -1,6 +1,6 @@
 ---
 created: "2024-07-04"
-updated: "2024-07-11"
+updated: "2024-08-17"
 record_type: "Copy review"
 stage: "comments"
 ---
@@ -24,3 +24,4 @@ All five accepted. Draft 2 carries them. The phrase the same day stays only for 
 ## Changes
 
 - 2024-07-11 Corrected a figure. the opener
+- 2024-08-17 Added the section on the contact block.
