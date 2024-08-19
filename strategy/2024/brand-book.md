@@ -1,15 +1,16 @@
 ---
 created: "2024-08-05"
-updated: "2024-08-08"
+updated: "2024-08-18"
 record_type: "Brand book"
 stage: "issued"
 version: "1.0"
 approver: "Sanjeev Sharma"
+supersedes: "version 0.1"
 ---
 
 # The Keylink Brand Book
 
-A short book, on purpose. It exists so that a new dispatcher, a printer and a driver say the same thing about us.
+Issued 8 August 2024. Version 1.0. A short book, on purpose. It exists so that a new dispatcher, a printer and a driver say the same thing about us.
 
 ## 1. What Keylink is
 
@@ -42,4 +43,8 @@ Navy, teal, gold, cream. The K mark leads. The wordmark is serif because it is o
 
 Before anything leaves the building, read it as the shipper's traffic clerk at 16:40 on a Friday. If it makes them sigh, rewrite it.
 
-Issued 8 August 2024, version 1.0. Signed S.S. 7 August 2024.
+Signed S.S. 7 August 2024.
+
+## Changes
+
+- 2024-08-18 Cut the rate example after the second read.
