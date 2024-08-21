@@ -1,6 +1,6 @@
 ---
 created: "2024-07-09"
-updated: "2024-07-29"
+updated: "2024-08-20"
 record_type: "Web copy"
 stage: "draft"
 url: "keylinktransport.com/about"
@@ -41,7 +41,3 @@ Dispatch 778-666-3626.
 
 - 2024-07-21 Read again after the dispatch comments and cut the dock notes.
 - 2024-08-20 Second read. Tightened the opener and removed the repetition.
-
-## Changes
-
-- 2024-07-29 Cut the rate example after the second read.
