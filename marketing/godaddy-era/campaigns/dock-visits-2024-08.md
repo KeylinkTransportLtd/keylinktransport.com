@@ -1,6 +1,6 @@
 ---
 created: "2024-08-12"
-updated: "2024-08-12"
+updated: "2024-08-21"
 record_type: "Campaign plan"
 stage: "draft"
 ---
@@ -41,3 +41,7 @@ Four afternoons. Two industrial parks in each: Abbotsford on the 27th and 28th, 
 ## Measure
 
 Visits made, brochures left, names with permission, and first calls booked. Reviewed weekly with Sanjeev.
+
+## Changes
+
+- 2024-08-21 Corrected the heading.
