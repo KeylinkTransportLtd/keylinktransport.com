@@ -1,6 +1,6 @@
 ---
 created: "2024-08-15"
-updated: "2024-08-15"
+updated: "2024-08-23"
 record_type: "Article"
 category: "Industry"
 slug: "freight-recession-canadian-carriers"
@@ -17,3 +17,7 @@ stage: "draft"
 Nearly 10,000 motor carriers exited the industry in the first half of 2024. The freight recession is reshaping Canadian trucking, and only the prepared will survive.
 
 [Read it on keylinktransport.ca](https://www.keylinktransport.ca/blog/freight-recession-canadian-carriers)
+
+## Changes
+
+- 2024-08-23 Cut the pallet count after the second read.
