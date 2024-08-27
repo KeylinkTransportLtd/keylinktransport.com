@@ -1,6 +1,6 @@
 ---
 created: "2024-08-22"
-updated: "2024-08-22"
+updated: "2024-08-26"
 record_type: "Article"
 category: "Industry"
 slug: "driver-inc-misclassification-crisis"
@@ -17,3 +17,7 @@ stage: "draft"
 Driver Inc. gives scofflaw carriers a 30% pricing advantage while costing Canada billions in unpaid taxes. Budget 2024 finally put enforcement teeth behind the crackdown.
 
 [Read it on keylinktransport.ca](https://www.keylinktransport.ca/blog/driver-inc-misclassification-crisis)
+
+## Changes
+
+- 2024-08-26 Cut the pallet count after the second read.
