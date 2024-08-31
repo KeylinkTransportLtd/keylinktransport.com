@@ -1,6 +1,6 @@
 ---
 created: "2024-08-26"
-updated: "2024-08-26"
+updated: "2024-08-30"
 record_type: "Campaign log"
 ---
 
@@ -25,3 +25,7 @@ Two of six reachable yards have no steady carrier, and both said so without bein
 ## Next
 
 Finish Langley on 3 and 4 September, then stop visiting and start calling. Seven names, seven calls, one week.
+
+## Changes
+
+- 2024-08-30 Corrected the unit mix.
