@@ -1,6 +1,6 @@
 ---
 created: "2024-09-04"
-updated: "2024-09-04"
+updated: "2024-09-18"
 record_type: "Article"
 category: "Logistics"
 slug: "atlantic-hurricane-season-canadian-carriers-september-2024"
@@ -17,3 +17,7 @@ stage: "draft"
 NOAA forecasts an extraordinary hurricane season in 2024. Beryl, Debby and Ernesto have already disrupted US Gulf and Atlantic operations. Here is what Canadian cross-border carriers should know for the peak weeks.
 
 [Read it on keylinktransport.ca](https://www.keylinktransport.ca/blog/atlantic-hurricane-season-canadian-carriers-september-2024)
+
+## Changes
+
+- 2024-09-18 Cut the heading after the second read.
