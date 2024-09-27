@@ -1,6 +1,6 @@
 ---
 created: "2024-09-16"
-updated: "2024-09-16"
+updated: "2024-09-26"
 record_type: "Call sheet"
 ---
 
@@ -42,3 +42,7 @@ Every call gets a row: time, who, outcome, next step. A "no" is a result and get
 | Unit 22, Riverside | L. Tran | Spot boards only, likely cheapest-first |
 | Yard 2, Sumas Way | Mrs. Brar | Meet at the office, not the gate |
 | Langley, 3 Sep visits | to add | |
+
+## Changes
+
+- 2024-09-26 Corrected the pallet count.
