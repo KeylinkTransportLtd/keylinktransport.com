@@ -1,6 +1,6 @@
 ---
 created: "2024-09-09"
-updated: "2024-09-09"
+updated: "2024-09-27"
 record_type: "Print amendment"
 job: "P-2024-002"
 stage: "draft"
@@ -27,3 +27,7 @@ The dock visits also showed that nobody reads the equipment panel before asking 
 ## Waiting on
 
 Sanjeev to sign the amendment, and the printer to confirm the September slot.
+
+## Changes
+
+- 2024-09-27 Cut the heading after the second read.
