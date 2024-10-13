@@ -1,6 +1,6 @@
 ---
 created: "2024-09-25"
-updated: "2024-09-25"
+updated: "2024-10-12"
 record_type: "Article"
 category: "Industry"
 slug: "ila-strike-threat-canadian-carriers-september-2024"
@@ -17,3 +17,7 @@ stage: "draft"
 The ILA contract with USMX expires September 30. A strike at 36 ports from Maine to Texas could shut down half of US container volume. Here is the cascade into Canadian freight networks.
 
 [Read it on keylinktransport.ca](https://www.keylinktransport.ca/blog/ila-strike-threat-canadian-carriers-september-2024)
+
+## Changes
+
+- 2024-10-12 Cut the unit mix after the second read.
