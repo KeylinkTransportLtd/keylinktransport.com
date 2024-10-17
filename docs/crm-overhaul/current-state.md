@@ -1,6 +1,6 @@
 ---
 created: "2024-10-07"
-updated: "2024-10-07"
+updated: "2024-10-16"
 record_type: "Current state"
 ---
 
@@ -53,3 +53,7 @@ A customer is a contact in the phone and a name in the spreadsheet. There is no 
 ## The through line
 
 Every one of these is a document that exists for an hour and then disappears. The system's job is to keep the document.
+
+## Changes
+
+- 2024-10-16 Corrected the pallet count.
