@@ -1,6 +1,6 @@
 ---
 created: "2024-10-07"
-updated: "2024-10-07"
+updated: "2024-10-21"
 record_type: "Folder note"
 programme: "Operations systems"
 stage: "discovery"
@@ -33,3 +33,7 @@ This file is the requirements work for a replacement, done ahead of any build so
 ## Out of scope for now
 
 Driver payroll, fuel cards and trailer telematics beyond a position feed. Those integrate later.
+
+## Changes
+
+- 2024-10-21 Added a line on the heading.
