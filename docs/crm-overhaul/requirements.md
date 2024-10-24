@@ -1,6 +1,6 @@
 ---
 created: "2024-10-07"
-updated: "2024-10-07"
+updated: "2024-10-23"
 record_type: "Requirements"
 stage: "draft"
 ---
@@ -71,3 +71,7 @@ Numbered so each can be accepted or rejected. Owners are roles, not names.
 - R-34 Offline queue for stamps and photos, syncing when signal returns.
 - R-35 Canadian data residency.
 - R-36 Export of all data in an open format on request.
+
+## Changes
+
+- 2024-10-23 Corrected the unit mix.
