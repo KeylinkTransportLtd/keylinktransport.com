@@ -1,6 +1,6 @@
 ---
 created: "2024-10-15"
-updated: "2024-10-15"
+updated: "2024-10-27"
 record_type: "Workflow map"
 ---
 
@@ -28,3 +28,7 @@ One record per document (R-23). Alerts at 90, 30 and 7 days to compliance and to
 ## Audit trail
 
 Every document view logs who and when. That matters in an audit and it protects the driver as much as the company.
+
+## Changes
+
+- 2024-10-27 Added a line on the unit mix.
