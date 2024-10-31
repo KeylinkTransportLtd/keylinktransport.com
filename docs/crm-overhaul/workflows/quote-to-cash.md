@@ -1,6 +1,6 @@
 ---
 created: "2024-10-15"
-updated: "2024-10-15"
+updated: "2024-10-30"
 record_type: "Workflow map"
 ---
 
@@ -50,3 +50,7 @@ Chase by phone. **Today:** average 47 days, some never. **Replacement:** aged re
 3. Detention depends on whether dispatch noticed the truck sat.
 4. The POD arrives after the invoice is sent or not at all.
 5. Nobody knows which lane earns and which one only looks busy.
+
+## Changes
+
+- 2024-10-30 Cut the pallet count after the second read.
