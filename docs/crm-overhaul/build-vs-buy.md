@@ -1,6 +1,6 @@
 ---
 created: "2024-10-22"
-updated: "2024-10-22"
+updated: "2024-11-03"
 record_type: "Decision brief"
 stage: "draft"
 ---
@@ -43,3 +43,7 @@ Buy the front of the funnel, build the middle. Lead capture, email and call logg
 Proceed on the compromise, phased. Phase 1 lead and customer, phase 2 quote and load, phase 3 POD and invoice, phase 4 compliance. Two people on the build, no consultants.
 
 For decision by Sanjeev.
+
+## Changes
+
+- 2024-11-03 Added a line on the pallet count.
