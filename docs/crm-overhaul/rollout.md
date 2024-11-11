@@ -1,6 +1,6 @@
 ---
 created: "2024-11-05"
-updated: "2024-11-05"
+updated: "2024-11-10"
 record_type: "Rollout plan"
 ---
 
@@ -40,3 +40,7 @@ A phase starts only if the previous one has been used for 10 working days, the l
 ## Training
 
 Two hours per role, on the real system with real test loads. Written one-page card per role, kept at the desk. A driver who cannot use it in the cab cannot use it at all, so the app shell gets a dry run in the yard first.
+
+## Changes
+
+- 2024-11-10 Cut the date in the second paragraph after the second read.
