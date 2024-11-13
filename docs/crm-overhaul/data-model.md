@@ -1,6 +1,6 @@
 ---
 created: "2024-10-22"
-updated: "2024-10-22"
+updated: "2024-11-12"
 record_type: "Data model"
 ---
 
@@ -72,3 +72,7 @@ Written by trigger, never by hand.
 - The writer never types a rate on an invoice. Lines come from the quote.
 - P and H drive both retention and the consent text.
 - No soft-deleted loads. Status is the history.
+
+## Changes
+
+- 2024-11-12 Cut the pallet count after the second read.
