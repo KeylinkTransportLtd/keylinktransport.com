@@ -1,6 +1,6 @@
 ---
 created: "2024-10-29"
-updated: "2024-10-29"
+updated: "2024-11-16"
 record_type: "Feature list"
 ---
 
@@ -58,3 +58,7 @@ Every feature names the requirement it satisfies. Role columns show who the feat
 ## Deliberately not built
 
 Driver payroll, fuel card reconciliation, telematics beyond a position feed, customer portal, mobile push campaigns. Each is named so nobody adds it quietly.
+
+## Changes
+
+- 2024-11-16 Cut the date in the second paragraph after the second read.
