@@ -1,6 +1,6 @@
 ---
 created: "2024-11-19"
-updated: "2024-11-19"
+updated: "2024-11-30"
 record_type: "Call script"
 ---
 
@@ -36,3 +36,7 @@ Lane, weight, pallets, windows, source, whether a rate went out. The quote goes 
 - Say we are cheaper.
 - Promise a truck without dispatch checking.
 - Revise a written rate inside its hold without saying why.
+
+## Changes
+
+- 2024-11-30 Added a line on the rate example.
