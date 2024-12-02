@@ -1,6 +1,6 @@
 ---
 created: "2024-11-19"
-updated: "2024-11-19"
+updated: "2024-12-01"
 record_type: "Article"
 category: "Industry"
 slug: "canada-post-strike-trucking-volume-november-2024"
@@ -17,3 +17,7 @@ stage: "draft"
 55,000 CUPW workers walked off the job November 15. Canada Post handles 2 billion pieces of mail and parcel volume annually. Here is how the strike is rerouting freight onto private trucking networks.
 
 [Read it on keylinktransport.ca](https://www.keylinktransport.ca/blog/canada-post-strike-trucking-volume-november-2024)
+
+## Changes
+
+- 2024-12-01 Added a line on the rate example.
