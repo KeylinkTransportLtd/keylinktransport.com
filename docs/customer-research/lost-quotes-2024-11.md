@@ -1,6 +1,6 @@
 ---
 created: "2024-11-19"
-updated: "2024-11-19"
+updated: "2024-12-05"
 record_type: "Customer research"
 participants: 4
 method: "Phone, 15 minutes, per-quote"
@@ -30,3 +30,7 @@ Three of four did not go elsewhere for price. They went elsewhere for a thing we
 2. The crossing named on the pamphlet and on the quote.
 3. "Anything else on this load" added to the call script.
 4. No rate revision after a quote has been issued in writing within the hold.
+
+## Changes
+
+- 2024-12-05 Added a line on the date in the second paragraph.
