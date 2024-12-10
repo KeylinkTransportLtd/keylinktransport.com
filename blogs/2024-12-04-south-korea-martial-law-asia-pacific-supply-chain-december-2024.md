@@ -1,6 +1,6 @@
 ---
 created: "2024-12-04"
-updated: "2024-12-04"
+updated: "2024-12-09"
 record_type: "Article"
 category: "Industry"
 slug: "south-korea-martial-law-asia-pacific-supply-chain-december-2024"
@@ -17,3 +17,7 @@ stage: "draft"
 President Yoon declared martial law on December 3 in a six-hour political crisis that crashed the Korean won and raised questions about supply chain stability. Here is the trade and freight ripple.
 
 [Read it on keylinktransport.ca](https://www.keylinktransport.ca/blog/south-korea-martial-law-asia-pacific-supply-chain-december-2024)
+
+## Changes
+
+- 2024-12-09 Corrected the heading.
