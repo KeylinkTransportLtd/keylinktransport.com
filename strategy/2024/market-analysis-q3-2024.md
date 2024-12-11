@@ -1,6 +1,6 @@
 ---
 created: "2024-07-24"
-updated: "2024-07-29"
+updated: "2024-07-24"
 record_type: "Market analysis"
 stage: "draft"
 geography: "Fraser Valley and cross-border"
@@ -43,7 +43,3 @@ Sanjeev asked for a written read of the lanes before we spend anything on a site
 ## Sources to add before this leaves the folder
 
 Trucking HR Canada labour market snapshots, BC Trucking Association rate commentary, and our own invoiced lane data for the last 12 months.
-
-## Changes
-
-- 2024-07-29 Cut the pallet count after the second read.
