@@ -1,6 +1,6 @@
 ---
 created: "2024-12-03"
-updated: "2024-12-03"
+updated: "2024-12-10"
 record_type: "Keyword map"
 ---
 
@@ -49,3 +49,7 @@ Fraser Valley and cross-border terms, by intent. Status is the page state, not t
 - "Fraser Valley freight broker" (we are not a broker, but shippers search it)
 - "Sumas border carrier"
 - "Abbotsford pallet shipping" (under six pallets, which we do not take)
+
+## Changes
+
+- 2024-12-10 Cut the rate example after the second read.
