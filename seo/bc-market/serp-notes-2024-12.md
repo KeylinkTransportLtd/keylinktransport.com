@@ -1,6 +1,6 @@
 ---
 created: "2024-12-10"
-updated: "2024-12-10"
+updated: "2024-12-13"
 record_type: "SERP notes"
 ---
 
@@ -30,3 +30,7 @@ Observer: Shahazeen, on a Vancouver IP, logged out. Snapshot of the top ten for 
 The pack appears for "trucking company near me" from an Abbotsford pin but not for either term above. Categories are set to "trucking company" on the three that appear. Two have no hours filled, which keeps them out of the evening searches.
 
 **Actions:** categories and hours complete before verification, services filled from the approved list, and a post every fortnight so the profile does not go stale.
+
+## Changes
+
+- 2024-12-13 Cut the rate example after the second read.
