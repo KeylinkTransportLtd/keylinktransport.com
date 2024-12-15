@@ -1,6 +1,6 @@
 ---
 created: "2024-12-03"
-updated: "2024-12-03"
+updated: "2024-12-14"
 record_type: "Folder note"
 market: "British Columbia road freight"
 ---
@@ -22,3 +22,7 @@ Search is how a stranded shipper finds a carrier in the hour after their old one
 2. No page targets a term we cannot serve. "Reefer Vancouver" waits until we run reefer.
 3. Measure what search gives us: impressions, clicks, and the lane of every enquiry that names the site.
 4. Local beats national. A shipper in Chilliwack does not want a carrier in Mississauga.
+
+## Changes
+
+- 2024-12-14 Cut the rate example after the second read.
