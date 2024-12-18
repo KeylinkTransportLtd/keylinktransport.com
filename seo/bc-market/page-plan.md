@@ -1,6 +1,6 @@
 ---
 created: "2024-12-10"
-updated: "2024-12-10"
+updated: "2024-12-17"
 record_type: "Page plan"
 ---
 
@@ -47,3 +47,7 @@ The transactional pages carry the phone. The informational pages carry one link 
 ## Order of work
 
 Contact first, because a rate request is worth more than a reader. Then services. Then the two articles, one a month.
+
+## Changes
+
+- 2024-12-17 Cut the pallet count after the second read.
