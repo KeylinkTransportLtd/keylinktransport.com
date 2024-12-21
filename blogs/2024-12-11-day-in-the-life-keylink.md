@@ -1,6 +1,6 @@
 ---
 created: "2024-12-11"
-updated: "2024-12-11"
+updated: "2024-12-20"
 record_type: "Article"
 category: "Company"
 slug: "day-in-the-life-keylink"
@@ -17,3 +17,7 @@ stage: "draft"
 4 AM wake-up, pre-trip inspection, border crossing, delivery. Follow a Keylink driver through a real cross-border run from Abbotsford to the US and back.
 
 [Read it on keylinktransport.ca](https://www.keylinktransport.ca/blog/day-in-the-life-keylink)
+
+## Changes
+
+- 2024-12-20 Cut the date in the second paragraph after the second read.
