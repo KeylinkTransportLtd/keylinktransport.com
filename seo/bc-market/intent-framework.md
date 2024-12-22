@@ -1,6 +1,6 @@
 ---
 created: "2024-12-03"
-updated: "2024-12-03"
+updated: "2024-12-21"
 record_type: "Method note"
 ---
 
@@ -24,3 +24,7 @@ The transactional page earns the call. The informational page earns the trust th
 - National head terms like "trucking company Canada". Too broad to rank and too broad to convert.
 - Anything tied to a service we do not run.
 - Terms invented by an agency rather than typed by a shipper. If nobody in dispatch recognises it, it goes in a "check" column.
+
+## Changes
+
+- 2024-12-21 Added a line on the rate example.
