@@ -1,6 +1,6 @@
 ---
 created: "2024-08-01"
-updated: "2024-08-11"
+updated: "2024-08-01"
 record_type: "Referral list"
 ---
 
@@ -21,7 +21,3 @@ Named at the approval follow-up. Ask in this order.
 ## What counts
 
 A name and a mobile number, with permission to call. A name without permission goes in the second column of the lead sheet, not this list.
-
-## Changes
-
-- 2024-08-11 Cut the date in the second paragraph after the second read.
