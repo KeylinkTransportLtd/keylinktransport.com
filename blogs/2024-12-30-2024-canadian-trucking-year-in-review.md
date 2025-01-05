@@ -1,6 +1,6 @@
 ---
 created: "2024-12-30"
-updated: "2024-12-30"
+updated: "2025-01-04"
 record_type: "Article"
 category: "Industry"
 slug: "2024-canadian-trucking-year-in-review"
@@ -17,3 +17,7 @@ stage: "draft"
 2024 closed with a freight recession in its 28th month, a Trump tariff threat hanging over Q1 2025, and a calendar of one disruption after another. The carriers who made it here are the ones who stayed disciplined.
 
 [Read it on keylinktransport.ca](https://www.keylinktransport.ca/blog/2024-canadian-trucking-year-in-review)
+
+## Changes
+
+- 2025-01-04 Added a line on the rate example.
