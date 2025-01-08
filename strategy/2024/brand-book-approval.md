@@ -1,6 +1,6 @@
 ---
 created: "2024-08-07"
-updated: "2024-08-10"
+updated: "2024-08-07"
 record_type: "Brand book approval"
 approver: "Sanjeev Sharma"
 ---
@@ -16,7 +16,3 @@ Signed with three edits. Everything else stands.
 The 16:40 test is right and should stay.
 
 Signed S.S. 7 August 2024.
-
-## Changes
-
-- 2024-08-10 Corrected the date in the second paragraph.
