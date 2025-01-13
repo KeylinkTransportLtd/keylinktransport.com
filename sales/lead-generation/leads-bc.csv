@@ -1,0 +1,41 @@
+company,city,sector,contact,role,phone,email,source,source_date,status,owner,last_touch,next_step,notes
+Northline Supply,Abbotsford,Building materials,R. Sandhu,Traffic clerk,(604) 200-0000,ship@northlinesupply.ca,Company site,2025-01-13,attempted,Shahazeen,,,Prefers email
+Pinecrest Industries,Langley,Building materials,M. Okafor,Shipping supervisor,(778) 211-2648,ship@pinecrestindustries.ca,Company site,2025-01-13,attempted,Shahazeen,,,
+Valley Ridge Trading,Surrey,Food wholesale,L. Tran,Dock lead,(236) 222-5296,ship@valleyridgetrading.ca,Company site,2025-01-14,attempted,Shahazeen,,,
+Aldergrove Works,Abbotsford,Food wholesale,P. Brar,Owner,(604) 233-7944,ship@aldergroveworks.ca,Company site,2025-01-15,attempted,Shahazeen,,,
+Silver Creek Products,Chilliwack,Pallets and crating,D. Whitfield,Logistics coordinator,(778) 245-0592,ship@silvercreekproducts.ca,Company site,2025-01-15,attempted,Shahazeen,,,
+Cedar Grove Manufacturing,Surrey,Steel fabrication,S. Aujla,Traffic manager,(236) 256-3240,ship@cedargrovemanufacturing.ca,Company site,2025-01-16,attempted,Shahazeen,,,Prefers email
+Stonebridge Holdings,Langley,Cabinetry,J. Nkemelu,Shipping clerk,(604) 267-5888,ship@stonebridgeholdings.ca,Company site,2025-01-17,attempted,Shahazeen,,,
+Harbourview Distribution,Abbotsford,Cabinetry,K. Doyle,Operations manager,(778) 278-8536,ship@harbourviewdistribution.ca,Company site,2025-01-17,attempted,Shahazeen,,,
+Meadowbrook Wholesale,Chilliwack,Landscape supply,H. Sidhu,Dispatch,(236) 290-1184,ship@meadowbrookwholesale.ca,Company site,2025-01-18,attempted,Shahazeen,,,
+Kingsway Sales,Delta,Packaging,T. Mazur,Purchasing,(604) 301-3832,ship@kingswaysales.ca,Company site,2025-01-19,attempted,Shahazeen,,,
+Summit Supply,Surrey,Plastics,A. Baptiste,Receiving,(778) 312-6480,ship@summitsupply.ca,Company site,2025-01-20,attempted,Shahazeen,,,Prefers email
+Redwood Industries,Langley,Roofing supply,C. Fong,Plant manager,(236) 323-9128,ship@redwoodindustries.ca,Company site,2025-01-20,attempted,Shahazeen,,,
+Ironwood Trading,Surrey,Flooring,N. Hardy,Supply coordinator,(604) 335-1776,ship@ironwoodtrading.ca,Company site,2025-01-21,new,Shahazeen,,,
+Brookside Works,Abbotsford,Hardware distribution,E. Villanueva,Shipping,(778) 346-4424,ship@brooksideworks.ca,Company site,2025-01-22,new,Shahazeen,,,
+Highfield Products,Delta,Beverage distribution,G. Toor,Owner,(236) 357-7072,ship@highfieldproducts.ca,Company site,2025-01-22,new,Shahazeen,,,
+Westgate Manufacturing,Langley,Furniture,B. Kwan,Warehouse lead,(604) 368-9720,ship@westgatemanufacturing.ca,Company site,2025-01-23,new,Shahazeen,,,Prefers email
+Fernhill Holdings,Surrey,Signage,M. Dhesi,Traffic,(778) 380-2368,ship@fernhillholdings.ca,Company site,2025-01-24,new,Shahazeen,,,
+Oakmont Distribution,Chilliwack,Moulding,F. Okonkwo,Logistics,(236) 391-5016,ship@oakmontdistribution.ca,Company site,2025-01-24,new,Shahazeen,,,
+Canal Wholesale,Abbotsford,Agricultural supply,R. Klassen,Owner,(604) 402-7664,ship@canalwholesale.ca,Company site,2025-01-25,new,Shahazeen,,,
+Maple Ridge Sales,Delta,Paper products,A. Mercier,Shipping supervisor,(778) 414-0312,ship@mapleridgesales.ca,Company site,2025-01-26,new,Shahazeen,,,
+Northline Supply,Langley,Tile and stone,R. Sandhu,Traffic clerk,(236) 425-2960,ship@northlinesupply.ca,Company site,2025-01-27,new,Shahazeen,,,Prefers email
+Pinecrest Industries,Surrey,Window and door,M. Okafor,Shipping supervisor,(604) 436-5608,ship@pinecrestindustries.ca,Company site,2025-01-27,new,Shahazeen,,,
+Valley Ridge Trading,Abbotsford,HVAC supply,L. Tran,Dock lead,(778) 447-8256,ship@valleyridgetrading.ca,Company site,2025-01-28,new,Shahazeen,,,
+Aldergrove Works,Surrey,Electrical supply,P. Brar,Owner,(236) 459-0904,ship@aldergroveworks.ca,Company site,2025-01-29,new,Shahazeen,,,
+Silver Creek Products,Langley,Drywall,D. Whitfield,Logistics coordinator,(604) 470-3552,ship@silvercreekproducts.ca,Company site,2025-01-29,new,Shahazeen,,,
+Cedar Grove Manufacturing,Chilliwack,Insulation,S. Aujla,Traffic manager,(778) 481-6200,ship@cedargrovemanufacturing.ca,Company site,2025-01-30,new,Shahazeen,,,Prefers email
+Stonebridge Holdings,Abbotsford,Modular buildings,J. Nkemelu,Shipping clerk,(236) 492-8848,ship@stonebridgeholdings.ca,Company site,2025-01-31,new,Shahazeen,,,
+Harbourview Distribution,Delta,Greenhouse supply,K. Doyle,Operations manager,(604) 504-1496,ship@harbourviewdistribution.ca,Company site,2025-01-31,new,Shahazeen,,,
+Meadowbrook Wholesale,Langley,Cannabis packaging,H. Sidhu,Dispatch,(778) 515-4144,ship@meadowbrookwholesale.ca,Company site,2025-02-01,new,Shahazeen,,,
+Kingsway Sales,Surrey,Textile,T. Mazur,Purchasing,(236) 526-6792,ship@kingswaysales.ca,Company site,2025-02-02,new,Shahazeen,,,
+Summit Supply,Abbotsford,Machine parts,A. Baptiste,Receiving,(604) 537-9440,ship@summitsupply.ca,Company site,2025-02-03,new,Shahazeen,,,Prefers email
+Redwood Industries,Chilliwack,Concrete products,C. Fong,Plant manager,(778) 549-2088,ship@redwoodindustries.ca,Company site,2025-02-03,new,Shahazeen,,,
+Ironwood Trading,Langley,Millwork,N. Hardy,Supply coordinator,(236) 560-4736,ship@ironwoodtrading.ca,Company site,2025-02-04,new,Shahazeen,,,
+Brookside Works,Abbotsford,Produce,E. Villanueva,Shipping,(604) 571-7384,ship@brooksideworks.ca,Company site,2025-02-05,new,Shahazeen,,,
+Highfield Products,Delta,Pet supply,G. Toor,Owner,(778) 583-0032,ship@highfieldproducts.ca,Company site,2025-02-05,new,Shahazeen,,,
+Westgate Manufacturing,Surrey,School supply,B. Kwan,Warehouse lead,(236) 594-2680,ship@westgatemanufacturing.ca,Company site,2025-02-06,new,Shahazeen,,,Prefers email
+Fernhill Holdings,Abbotsford,Print shop,M. Dhesi,Traffic,(604) 605-5328,ship@fernhillholdings.ca,Company site,2025-02-07,new,Shahazeen,,,
+Oakmont Distribution,Surrey,Janitorial supply,F. Okonkwo,Logistics,(778) 616-7976,ship@oakmontdistribution.ca,Company site,2025-02-07,new,Shahazeen,,,
+Canal Wholesale,Langley,Scaffolding,R. Klassen,Owner,(236) 628-0624,ship@canalwholesale.ca,Company site,2025-02-08,new,Shahazeen,,,
+Maple Ridge Sales,Chilliwack,Truck parts,A. Mercier,Shipping supervisor,(604) 639-3272,ship@mapleridgesales.ca,Company site,2025-02-09,new,Shahazeen,,,
