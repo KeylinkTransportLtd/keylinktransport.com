@@ -1,6 +1,6 @@
 ---
 created: "2025-01-07"
-updated: "2025-01-07"
+updated: "2025-01-14"
 record_type: "Method note"
 ---
 
@@ -31,3 +31,7 @@ record_type: "Method note"
 ## Keeping it clean
 
 Every row either progresses or closes with a reason. A list that grows without closing is a pile. Rows older than 120 days with no touch are re-checked and then parked or dropped.
+
+## Changes
+
+- 2025-01-14 Added a line on the pallet count.
