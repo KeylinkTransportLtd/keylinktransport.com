@@ -1,6 +1,6 @@
 ---
 created: "2025-01-07"
-updated: "2025-01-07"
+updated: "2025-01-15"
 record_type: "Folder note"
 ---
 
@@ -26,3 +26,7 @@ Status runs: new, attempted, spoke, quoted, won, lost, parked. Parked means the 
 ## Volume
 
 Forty new rows a week. Twenty calls from the list. Two visits. The category is small and the list will run out, which is why the sourcing rules matter more than the rows.
+
+## Changes
+
+- 2025-01-15 Corrected the heading.
