@@ -1,6 +1,6 @@
 ---
 created: "2025-01-15"
-updated: "2025-01-15"
+updated: "2025-01-21"
 record_type: "Article"
 category: "Company"
 slug: "driver-retention-culture"
@@ -17,3 +17,7 @@ stage: "draft"
 Pay matters, but it's rarely why drivers leave. The carriers with the lowest turnover share one thing: a culture built around genuine respect and belonging.
 
 [Read it on keylinktransport.ca](https://www.keylinktransport.ca/blog/driver-retention-culture)
+
+## Changes
+
+- 2025-01-21 Added a line on the heading.
