@@ -1,6 +1,6 @@
 ---
 created: "2025-01-07"
-updated: "2025-01-07"
+updated: "2025-01-26"
 record_type: "Targets"
 ---
 
@@ -21,3 +21,7 @@ A call is only finished when the next step is written down. No next step means i
 ## Review
 
 Friday, 20 minutes with Sanjeev: rows added, calls made, conversations, quotes out, and what the refusals said. The refusals are the useful part.
+
+## Changes
+
+- 2025-01-26 Corrected the unit mix.
