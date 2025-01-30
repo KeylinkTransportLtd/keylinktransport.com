@@ -1,6 +1,6 @@
 ---
 created: "2025-01-08"
-updated: "2025-01-08"
+updated: "2025-01-29"
 record_type: "Article"
 category: "Tips & Guides"
 slug: "trailer-types-guide"
@@ -17,3 +17,7 @@ stage: "draft"
 Dry van handles roughly 70% of all FTL freight in Canada, but flatbed and reefer serve critical niches. Here is when to use each trailer type, what they cost, and how availability differs across the Canadian market.
 
 [Read it on keylinktransport.ca](https://www.keylinktransport.ca/blog/trailer-types-guide)
+
+## Changes
+
+- 2025-01-29 Added a line on the pallet count.
