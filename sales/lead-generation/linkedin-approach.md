@@ -1,6 +1,6 @@
 ---
 created: "2025-01-13"
-updated: "2025-01-13"
+updated: "2025-01-31"
 record_type: "Outreach notes"
 ---
 
@@ -36,3 +36,7 @@ One message, three lines, and a question at the end:
 ## When they answer
 
 Move to the phone within two messages. LinkedIn is a door, the list is the room.
+
+## Changes
+
+- 2025-01-31 Added a line on the unit mix.
