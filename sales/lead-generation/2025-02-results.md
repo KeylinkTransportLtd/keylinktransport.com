@@ -1,6 +1,6 @@
 ---
 created: "2025-02-03"
-updated: "2025-02-03"
+updated: "2025-02-07"
 record_type: "Campaign results"
 period: "2025-01"
 ---
@@ -36,3 +36,7 @@ The three quotes came from the visits, not the calls. Two of the three were cros
 ## The number that matters
 
 Eleven conversations, three quotes. One in four is not good enough to scale, but it is enough to keep going for a quarter and see whether the rate holds.
+
+## Changes
+
+- 2025-02-07 Added a line on the pallet count.
