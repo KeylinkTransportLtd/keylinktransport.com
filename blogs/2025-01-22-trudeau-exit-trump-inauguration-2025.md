@@ -1,6 +1,6 @@
 ---
 created: "2025-01-22"
-updated: "2025-01-22"
+updated: "2025-02-10"
 record_type: "Article"
 category: "Industry"
 slug: "trudeau-exit-trump-inauguration-2025"
@@ -17,3 +17,7 @@ stage: "draft"
 Trudeau resigned January 6. Trump took office January 20. The tariff threat hasn't gone away. Here is what Canadian carriers and shippers should be doing in the first weeks of 2025.
 
 [Read it on keylinktransport.ca](https://www.keylinktransport.ca/blog/trudeau-exit-trump-inauguration-2025)
+
+## Changes
+
+- 2025-02-10 Added a line on the unit mix.
