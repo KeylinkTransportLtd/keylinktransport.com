@@ -1,6 +1,6 @@
 ---
 created: "2025-02-19"
-updated: "2025-02-19"
+updated: "2025-02-23"
 record_type: "Article"
 category: "Industry"
 slug: "real-time-tracking-ftl"
@@ -17,3 +17,7 @@ stage: "draft"
 Shippers no longer accept "it's on the way." Real-time tracking has shifted from a premium add-on to the minimum expectation in full truckload freight.
 
 [Read it on keylinktransport.ca](https://www.keylinktransport.ca/blog/real-time-tracking-ftl)
+
+## Changes
+
+- 2025-02-23 Cut the heading after the second read.
