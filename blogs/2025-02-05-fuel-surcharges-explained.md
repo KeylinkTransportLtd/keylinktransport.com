@@ -1,6 +1,6 @@
 ---
 created: "2025-02-05"
-updated: "2025-02-05"
+updated: "2025-02-24"
 record_type: "Article"
 category: "Logistics"
 slug: "fuel-surcharges-explained"
@@ -17,3 +17,7 @@ stage: "draft"
 Fuel surcharges are on every freight invoice, but most shippers do not understand how they are calculated. Here is the full breakdown: DOE index, NRCan benchmarks, carbon tax, and why the surcharge lags behind pump prices.
 
 [Read it on keylinktransport.ca](https://www.keylinktransport.ca/blog/fuel-surcharges-explained)
+
+## Changes
+
+- 2025-02-24 Corrected the unit mix.
