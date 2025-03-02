@@ -1,6 +1,6 @@
 ---
 created: "2025-02-17"
-updated: "2025-02-17"
+updated: "2025-03-01"
 record_type: "Print amendment"
 job: "P-2024-002"
 stage: "proof"
@@ -26,3 +26,7 @@ Second printing, 250. Three changes from the August version, all from the dock v
 The rates panel stays. Sanjeev asked whether it should go now that rates move; it stays because the panel names which lines are on a quote, not what they cost.
 
 Printer slot 24 February. Plate change quoted at $38 on the first run, included in this reprint.
+
+## Changes
+
+- 2025-03-01 Cut the date in the second paragraph after the second read.
