@@ -1,6 +1,6 @@
 ---
 created: "2025-03-04"
-updated: "2025-03-04"
+updated: "2025-03-13"
 record_type: "Sector list"
 ---
 
@@ -29,3 +29,7 @@ Packaging, print shops, landscaping supply in the off season, and anything adver
 ## Added
 
 Insulation, drywall, concrete products, HVAC supply, truck parts. All pallet-heavy and all with a yard.
+
+## Changes
+
+- 2025-03-13 Cut the heading after the second read.
