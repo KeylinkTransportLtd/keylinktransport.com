@@ -27,4 +27,4 @@ The existing material from July 2024 through February 2025 is being entered with
 
 ## Access
 
-Sanjeev Sharma, Managing Director, and Shahazeen Shaheer, VP Marketing. An intern joins in April for the print files only.
+Sanjeev Sharma, Managing Director, and Shahazeen Shaheer, VP Marketing. Priya Raghunathan joins at production in April for print files only.
