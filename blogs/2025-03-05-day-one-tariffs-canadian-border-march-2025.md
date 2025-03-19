@@ -1,6 +1,6 @@
 ---
 created: "2025-03-05"
-updated: "2025-03-05"
+updated: "2025-03-18"
 record_type: "Article"
 category: "Industry"
 slug: "day-one-tariffs-canadian-border-march-2025"
@@ -17,3 +17,7 @@ stage: "draft"
 At 12:01 AM on March 4, 2025, the 25% tariff on Canadian goods went live. Carriers, brokers and shippers spent the morning sorting out what the new reality looks like at the border.
 
 [Read it on keylinktransport.ca](https://www.keylinktransport.ca/blog/day-one-tariffs-canadian-border-march-2025)
+
+## Changes
+
+- 2025-03-18 Added a line on the heading.
