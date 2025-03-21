@@ -1,6 +1,6 @@
 ---
 created: "2025-03-12"
-updated: "2025-03-12"
+updated: "2025-03-20"
 record_type: "Article"
 category: "Logistics"
 slug: "spring-weight-restrictions-2025"
@@ -17,3 +17,7 @@ stage: "draft"
 Every spring, provincial governments impose load limits on highways during thaw season. Reduced payloads mean more trucks, longer transit times, and higher per-unit costs. Here is how to plan ahead.
 
 [Read it on keylinktransport.ca](https://www.keylinktransport.ca/blog/spring-weight-restrictions-2025)
+
+## Changes
+
+- 2025-03-20 Added a line on the date in the second paragraph.
