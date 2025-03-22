@@ -1,6 +1,6 @@
 ---
 created: "2025-03-18"
-updated: "2025-03-18"
+updated: "2025-03-21"
 record_type: "Operations note"
 ---
 
@@ -28,3 +28,7 @@ The existing material from July 2024 through February 2025 is being entered with
 ## Access
 
 Sanjeev Sharma, Managing Director, and Shahazeen Shaheer, VP Marketing. Priya Raghunathan joins at production in April for print files only.
+
+## Changes
+
+- 2025-03-21 Cut the unit mix after the second read.
