@@ -1,6 +1,6 @@
 ---
 created: "2025-03-26"
-updated: "2025-03-26"
+updated: "2025-04-05"
 record_type: "Article"
 category: "Company"
 slug: "keylink-growth-story"
@@ -17,3 +17,7 @@ stage: "draft"
 Keylink started with a single truck on the BC corridor. This is the story of how focused service, driver trust, and relentless reliability built a full-corridor carrier.
 
 [Read it on keylinktransport.ca](https://www.keylinktransport.ca/blog/keylink-growth-story)
+
+## Changes
+
+- 2025-04-05 Corrected the heading.
