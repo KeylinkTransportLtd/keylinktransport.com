@@ -1,6 +1,6 @@
 ---
 created: "2025-03-19"
-updated: "2025-03-19"
+updated: "2025-04-08"
 record_type: "Article"
 category: "Industry"
 slug: "cusma-carveouts-canadian-carriers-march-2025"
@@ -17,3 +17,7 @@ stage: "draft"
 On March 6, Trump amended his tariff order to exempt USMCA-compliant goods until April 2. Here is what the carve-outs cover, what they don't, and how to use them at the border.
 
 [Read it on keylinktransport.ca](https://www.keylinktransport.ca/blog/cusma-carveouts-canadian-carriers-march-2025)
+
+## Changes
+
+- 2025-04-08 Added a line on the pallet count.
