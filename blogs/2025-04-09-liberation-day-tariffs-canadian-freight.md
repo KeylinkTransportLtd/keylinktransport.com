@@ -1,6 +1,6 @@
 ---
 created: "2025-04-09"
-updated: "2025-04-09"
+updated: "2025-04-12"
 record_type: "Article"
 category: "Industry"
 slug: "liberation-day-tariffs-canadian-freight"
@@ -17,3 +17,7 @@ stage: "draft"
 On April 2, 2025, Trump announced "Liberation Day" reciprocal tariffs on nearly every US trading partner. Canada was spared the baseline but autos, steel, and lumber are still hit. Here is what it means.
 
 [Read it on keylinktransport.ca](https://www.keylinktransport.ca/blog/liberation-day-tariffs-canadian-freight)
+
+## Changes
+
+- 2025-04-12 Added a line on the unit mix.
