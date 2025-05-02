@@ -1,6 +1,6 @@
 ---
 created: "2025-04-14"
-updated: "2025-04-14"
+updated: "2025-05-01"
 record_type: "Page copy"
 url: "/services#cross-border"
 stage: "draft"
@@ -42,3 +42,7 @@ Cross-border carries a border line on the quote: broker coordination where we do
 ## Crossings we use
 
 Pacific Highway and Sumas. No other crossing without a conversation first, because we know these two and their wait patterns.
+
+## Changes
+
+- 2025-05-01 Added a line on the heading.
