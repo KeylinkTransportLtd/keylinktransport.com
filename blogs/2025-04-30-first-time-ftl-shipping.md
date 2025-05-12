@@ -1,6 +1,6 @@
 ---
 created: "2025-04-30"
-updated: "2025-04-30"
+updated: "2025-05-11"
 record_type: "Article"
 category: "Tips & Guides"
 slug: "first-time-ftl-shipping"
@@ -17,3 +17,7 @@ stage: "draft"
 Your first full truckload shipment doesn't have to be stressful. This plain-language guide covers booking, timing, documentation, and what to watch for on delivery day.
 
 [Read it on keylinktransport.ca](https://www.keylinktransport.ca/blog/first-time-ftl-shipping)
+
+## Changes
+
+- 2025-05-11 Cut the unit mix after the second read.
