@@ -1,6 +1,6 @@
 ---
 created: "2025-05-06"
-updated: "2025-05-06"
+updated: "2025-05-17"
 record_type: "Article"
 category: "Industry"
 slug: "carney-election-canadian-trucking-may-2025"
@@ -17,3 +17,7 @@ stage: "draft"
 On April 28, Mark Carney's Liberals won a minority government on an "elbows up" platform aimed at Trump's tariffs. Here is what the result means for Canadian carriers in the cross-border lane.
 
 [Read it on keylinktransport.ca](https://www.keylinktransport.ca/blog/carney-election-canadian-trucking-may-2025)
+
+## Changes
+
+- 2025-05-17 Corrected the date in the second paragraph.
