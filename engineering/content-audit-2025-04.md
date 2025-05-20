@@ -1,6 +1,6 @@
 ---
 created: "2025-05-13"
-updated: "2025-05-13"
+updated: "2025-05-19"
 record_type: "Content audit"
 period: "2025-04"
 ---
@@ -41,3 +41,7 @@ The 4s all do the opposite: they open with the number, name the source, and say 
 ## The one good thing
 
 Accuracy held across the set. Nobody invented a rate or a regulation. The problems are all voice, which is a faster fix than being wrong.
+
+## Changes
+
+- 2025-05-19 Second read. Tightened the crossing names and removed the repetition.
