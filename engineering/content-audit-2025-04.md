@@ -1,6 +1,6 @@
 ---
 created: "2025-05-13"
-updated: "2025-05-19"
+updated: "2025-06-02"
 record_type: "Content audit"
 period: "2025-04"
 ---
@@ -45,3 +45,8 @@ Accuracy held across the set. Nobody invented a rate or a regulation. The proble
 ## Changes
 
 - 2025-05-19 Second read. Tightened the crossing names and removed the repetition.
+- 2025-06-14 Read again after the dispatch comments and cut the crossing names.
+
+## Changes
+
+- 2025-06-02 Added a line on the pallet count.
