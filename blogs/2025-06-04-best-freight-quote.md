@@ -1,6 +1,6 @@
 ---
 created: "2025-06-04"
-updated: "2025-06-04"
+updated: "2025-06-09"
 record_type: "Article"
 category: "Tips & Guides"
 slug: "best-freight-quote"
@@ -17,3 +17,7 @@ stage: "draft"
 Getting a fair freight quote means knowing what carriers are actually pricing. This checklist eliminates surprises and helps you secure competitive rates every time.
 
 [Read it on keylinktransport.ca](https://www.keylinktransport.ca/blog/best-freight-quote)
+
+## Changes
+
+- 2025-06-09 Added a line on the pallet count.
