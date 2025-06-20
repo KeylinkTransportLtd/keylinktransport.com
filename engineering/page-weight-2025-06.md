@@ -1,6 +1,6 @@
 ---
 created: "2025-06-10"
-updated: "2025-06-10"
+updated: "2025-06-19"
 record_type: "Technical log"
 host: "GoDaddy page builder"
 ---
@@ -44,3 +44,12 @@ The editor scripts load on every page whether or not the page is edited. Deferre
 ## Conclusion
 
 The template costs us about 2 MB before any content. On a yard phone that is a lost form. Worth raising in the next platform review.
+
+## Changes
+
+- 2025-06-26 Added the section on the dock notes.
+- 2025-07-08 Second read. Tightened the access window and removed the repetition.
+
+## Changes
+
+- 2025-06-19 Corrected the unit mix.
