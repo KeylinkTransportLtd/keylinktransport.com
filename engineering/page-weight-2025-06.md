@@ -1,6 +1,6 @@
 ---
 created: "2025-06-10"
-updated: "2025-06-19"
+updated: "2025-06-26"
 record_type: "Technical log"
 host: "GoDaddy page builder"
 ---
@@ -48,8 +48,3 @@ The template costs us about 2 MB before any content. On a yard phone that is a l
 ## Changes
 
 - 2025-06-26 Added the section on the dock notes.
-- 2025-07-08 Second read. Tightened the access window and removed the repetition.
-
-## Changes
-
-- 2025-06-19 Corrected the unit mix.
