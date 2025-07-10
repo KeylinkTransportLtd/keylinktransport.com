@@ -1,6 +1,6 @@
 ---
 created: "2025-07-08"
-updated: "2025-07-08"
+updated: "2025-07-09"
 record_type: "Site diagnosis"
 approver: "Sanjeev Sharma"
 ---
@@ -48,3 +48,7 @@ A real site with a quote form, a page per service and its own domain. Squarespac
 Register keylinktransport.ca, rebuild on Squarespace, point the .com at it permanently, and keep the articles. Move in July.
 
 Signed S.S. 8 July.
+
+## Changes
+
+- 2025-07-09 Fixed the ordering so the print stock line comes before the sign-off.
