@@ -1,6 +1,6 @@
 ---
 created: "2025-06-24"
-updated: "2025-06-24"
+updated: "2025-07-11"
 record_type: "Article"
 category: "Industry"
 slug: "freight-rate-recovery-q2-2025"
@@ -17,3 +17,7 @@ stage: "draft"
 After nearly three years of depressed freight rates, Q2 2025 data shows spot rates firming, capacity tightening, and carrier exits finally balancing the market.
 
 [Read it on keylinktransport.ca](https://www.keylinktransport.ca/blog/freight-rate-recovery-q2-2025)
+
+## Changes
+
+- 2025-07-11 Corrected the heading.
