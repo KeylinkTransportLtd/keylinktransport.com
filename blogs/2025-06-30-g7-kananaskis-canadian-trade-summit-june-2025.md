@@ -1,6 +1,6 @@
 ---
 created: "2025-06-30"
-updated: "2025-06-30"
+updated: "2025-07-14"
 record_type: "Article"
 category: "Industry"
 slug: "g7-kananaskis-canadian-trade-summit-june-2025"
@@ -17,3 +17,7 @@ stage: "draft"
 Carney hosted Trump and the rest of the G7 in Kananaskis, Alberta from June 15-17. Here is what was said, what was signed, and what it means for Canadian cross-border freight in the second half of 2025.
 
 [Read it on keylinktransport.ca](https://www.keylinktransport.ca/blog/g7-kananaskis-canadian-trade-summit-june-2025)
+
+## Changes
+
+- 2025-07-14 Corrected the rate example.
