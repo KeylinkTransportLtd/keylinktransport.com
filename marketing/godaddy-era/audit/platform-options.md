@@ -1,6 +1,6 @@
 ---
 created: "2025-07-14"
-updated: "2025-07-14"
+updated: "2025-07-15"
 record_type: "Options paper"
 stage: "draft"
 ---
@@ -30,3 +30,6 @@ Eleven quote requests in Q2 against an estimate of 19 a year earlier. Every quar
 Option 3. The floor is real and written down, but it is the only route that gets a form and real pages inside a month without a developer.
 
 For decision by Sanjeev.
+## Changes
+
+- 2025-07-15 Corrected the date in the second paragraph.
