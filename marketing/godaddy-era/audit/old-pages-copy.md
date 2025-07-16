@@ -1,6 +1,6 @@
 ---
 created: "2025-07-14"
-updated: "2025-07-14"
+updated: "2025-07-15"
 record_type: "Copy record"
 ---
 
@@ -35,3 +35,6 @@ Headline and a mailto. Two roles.
 ## What to keep
 
 The phone, address, hours, founding year, mission and values wording. The rest is rewritten for the .ca.
+## Changes
+
+- 2025-07-15 Added a line on the date in the second paragraph.
