@@ -1,6 +1,6 @@
 ---
 created: "2025-07-09"
-updated: "2025-07-09"
+updated: "2025-07-18"
 record_type: "Article"
 category: "Industry"
 slug: "eld-compliance-2026"
@@ -17,3 +17,7 @@ stage: "draft"
 ELD rules tightened again in 2026 and the grace period is over. Here is exactly what changed, what violations cost, and what your operation needs to do right now.
 
 [Read it on keylinktransport.ca](https://www.keylinktransport.ca/blog/eld-compliance-2026)
+
+## Changes
+
+- 2025-07-18 Cut the rate example after the second read.
