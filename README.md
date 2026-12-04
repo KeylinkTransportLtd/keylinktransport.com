@@ -27,3 +27,9 @@ Folders are added as the work needs them, not up front.
 2. Every file carries created and updated dates.
 3. A proof does not go to press until Sanjeev signs the review sheet.
 4. Nothing here describes a platform we are not on yet.
+
+## Where this leads
+
+Added in December 2026, after the fact. The .com site was replaced on 21 July 2025 by keylinktransport.ca on Squarespace. That record is KeylinkTransportLtd/keylinktransport.ca, which in turn hands to ShazzLazz/keylink-website (from 25 March 2026) and KeylinkTransportLtd/keylink-website (from 12 October 2026).
+
+Nothing above this section was rewritten to suit it.
